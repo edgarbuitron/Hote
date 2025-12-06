@@ -1,0 +1,13 @@
+### Probar acceso a servicios.php
+GET http://localhost/hotel/public/servicios.php
+Accept: text/html
+
+### Probar con parámetros
+GET http://localhost/hotel/public/servicios.php?categoria=spa
+Accept: text/html
+
+### Probar tiempos de respuesta
+# @name servicios
+GET http://localhost/hotel/public/servicios.php
+
+@responseTime = {{servicios.response.headers.x-response-time}}
